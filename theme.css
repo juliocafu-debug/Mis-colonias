@@ -1,0 +1,39 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./static";
+@plugin "daisyui" {
+  themes: false;
+  prefix: "du-";
+  include: button, card;
+  logs: false;
+}
+@plugin "daisyui/theme" {
+  name: "colonias";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #fffaf3;
+  --color-base-200: #faf5eb;
+  --color-base-300: #ead9c4;
+  --color-base-content: #2e201a;
+  --color-primary: #74411f;
+  --color-primary-content: #fffaf3;
+  --color-secondary: #f0dfc8;
+  --color-secondary-content: #573018;
+  --radius-box: 1rem;
+  --radius-field: 0.65rem;
+}
+@plugin "daisyui/theme" {
+  name: "colonias-dark";
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: #2b2131;
+  --color-base-200: #1c1722;
+  --color-base-300: #42334b;
+  --color-base-content: #f9ecdc;
+  --color-primary: #f2c487;
+  --color-primary-content: #301f24;
+  --color-secondary: #45344d;
+  --color-secondary-content: #f9ecdc;
+  --radius-box: 1rem;
+  --radius-field: 0.65rem;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mis-colonias",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tailwindcss -i ./theme.css -o ./static/theme.css --minify" },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "daisyui": "^5.0.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
