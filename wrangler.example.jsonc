@@ -2,10 +2,19 @@
   "name": "mis-colonias",
   "main": "worker/index.js",
   "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "colonias.miscafelitos.com", "custom_domain": true }
+  ],
+  "vars": {
+    "AUTH_ORIGIN": "https://colonias.miscafelitos.com",
+    "SEARCH_ORIGIN": "https://mis-colonias.vercel.app",
+    "LOCAL_LOGIN": "false"
+  },
   "assets": {
     "directory": "./static",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/s/*"]
+    "run_worker_first": ["/api/*", "/s/*", "/privacidad"]
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "mis-colonias", "database_id": "00000000-0000-4000-8000-000000000001", "migrations_dir": "migrations" }
