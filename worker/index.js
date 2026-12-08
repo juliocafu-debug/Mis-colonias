@@ -1,5 +1,6 @@
 import { securityHeaders } from './security-headers.js';
 import { account, development, finishGoogle, googleEnabled, localLogin, logout, startGoogle, token } from './auth.js';
+import { handleBarcode, handlePerfume, handleSearch } from './catalogo.js';
 
 const privateHeaders = {
   'Cache-Control': 'no-store',
@@ -14,7 +15,8 @@ const cleanCard = (id, payload) => ({ ...JSON.parse(payload), id: JSON.parse(id)
 function publicCard(card) {
   const { id, brand, name, year, img, family, season, occasion, notes } = card;
   return { id, brand, name, year, img, family, season, occasion, notes,
-    data: { fragrantica: { family: card.data?.fragrantica?.family, pyramid: card.data?.fragrantica?.pyramid },
+    data: { catalogo: { pyramid: card.data?.catalogo?.pyramid },
+      fragrantica: { family: card.data?.fragrantica?.family, pyramid: card.data?.fragrantica?.pyramid },
       parfumo: { pyramid: card.data?.parfumo?.pyramid } } };
 }
 
@@ -121,18 +123,9 @@ async function handle(request, env) {
   const canonical = env.AUTH_ORIGIN === url.origin ||
     (local && env.AUTH_ORIGIN === 'http://localhost:' + url.port);
   const google = googleEnabled(env) && env.AUTH_ORIGIN === url.origin && (url.protocol === 'https:' || local);
-  if (method === 'GET' && ['/api/search', '/api/perfume'].includes(path)) {
-    if (!env.SEARCH_ORIGIN) return json({ error: 'Búsqueda sin configurar.' }, 503);
-    try {
-      const response = await fetch(new URL(path + url.search, env.SEARCH_ORIGIN));
-      const headers = new Headers(response.headers);
-      headers.set('Cache-Control', 'no-store');
-      return new Response(response.body, { status: response.status, headers });
-    } catch (error) {
-      console.error('No se ha podido contactar con el buscador', env.SEARCH_ORIGIN, error);
-      return json({ error: 'Buscador no disponible.' }, 502);
-    }
-  }
+  if (method === 'GET' && path === '/api/search') return handleSearch(request, env);
+  if (method === 'GET' && path === '/api/barcode') return handleBarcode(request, env);
+  if (method === 'GET' && path === '/api/perfume') return handlePerfume(request, env);
   if (['GET', 'HEAD'].includes(method) && (path === '/privacidad' || path === '/privacidad/')) {
     return env.ASSETS.fetch(new Request(new URL('/privacidad', url), { method }));
   }

@@ -1,3 +1,17 @@
+# Mis Colonias · Búsqueda abierta (8 de diciembre)
+
+Esta sección sustituye a lo que dicen más abajo sobre Parfumo, Fragrantica, Flask y Vercel.
+
+- La búsqueda usa **solo** el catálogo abierto (Scento CC BY 4.0, Open Beauty Facts ODbL, Wikidata CC0) y la lista propia. Se ha borrado el proxy a Flask/Vercel (`SEARCH_ORIGIN`, `server.py`, `api/`, `vercel.json`, `render.yaml`, etc.).
+- Búsqueda aproximada (erratas, palabras sueltas, sinónimos), por código de barras y con la foto en varias pasadas.
+- La lista propia se compone con `datos/construir_lista_propia.py`. Cada entrada lleva la URL oficial y la fecha.
+- Atribución visible en `/privacidad#fuentes` y en las fichas.
+- Se mantienen las cabeceras de seguridad (CSP con `wasm-unsafe-eval` para zxing y recursos de este mismo origen), Tesseract local y la caché del SW por versión (se añade `/foto.js` a los archivos del SW).
+- Las fichas guardadas antes con notas de Parfumo/Fragrantica siguen mostrando esas notas (son datos del propio usuario); no se vuelve a pedir nada a esos servicios.
+- Pasos de publicación: ver `INFORME_BUSQUEDA.md` (sección 4). Ya no hay `SEARCH_ORIGIN` ni servidor Flask.
+
+---
+
 # Mis Colonias · Cambios del 7 de diciembre
 
 ## Qué cambia

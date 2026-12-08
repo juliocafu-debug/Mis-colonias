@@ -33,8 +33,8 @@ function render(card) {
   for (const value of [card.family || card.data?.fragrantica?.family, card.season, card.occasion].filter(Boolean)) {
     element('p', value, item);
   }
-  const sources = card.data?.fragrantica?.pyramid;
-  const notes = card.notes ?? (Object.values(sources ?? {}).some(value => value?.length) ? sources : card.data?.parfumo?.pyramid);
+  const hasNotes = pyramid => Object.values(pyramid ?? {}).some(value => value?.length);
+  const notes = card.notes ?? [card.data?.catalogo?.pyramid, card.data?.fragrantica?.pyramid, card.data?.parfumo?.pyramid].find(hasNotes);
   for (const [key, label] of [['salida', 'Salida'], ['corazon', 'Corazón'], ['fondo', 'Fondo'], ['lineal', 'Lineales']]) {
     if (!Array.isArray(notes?.[key]) || !notes[key].length) continue;
     const row = element('p', '', item);

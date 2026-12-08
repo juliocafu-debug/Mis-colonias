@@ -1,26 +1,29 @@
-# Mis-colonias
+# Mis Colonias
 
-PWA para guardar colonias con foto, analizar notas desde Fragrantica/Parfumo y ver clones baratos.
+PWA para guardar colonias con foto, notas olfativas y apuntes. Corre en un Worker de Cloudflare con D1 y R2.
 
-## Arranque local
+## Búsqueda
+
+La búsqueda funciona **solo con un catálogo abierto** dentro del propio Worker (`worker/buscador.js`, `worker/catalogo.js`):
+
+- Scento (CC BY 4.0), Open Beauty Facts (ODbL 1.0) y Wikidata (CC0).
+- Lista propia (`datos/lista_propia.json` y `.csv`): nombres de producto comprobados en las webs oficiales de cada marca, con la URL consultada y la fecha.
+
+No se consulta ningún otro servicio (ni Parfumo ni Fragrantica). La atribución está en `/privacidad#fuentes` y en cada ficha.
+
+Para regenerar el índice tras editar la lista propia: `python3 datos/construir_lista_propia.py` (crea `static/catalogo/indice.tsv`).
+
+Rutas: `/api/search?q=…`, `/api/barcode?code=…`, `/api/perfume?url=catalogo:<id>`.
+
+## Foto
+
+El navegador lee el código de barras (BarcodeDetector o `zxing-wasm`, en `static/vendor/zxing/`) y la etiqueta (Tesseract local, en `static/vendor/tesseract/`) con varias pasadas. Con ello se hacen hasta 4 búsquedas y se muestra una lista para elegir.
+
+## Local
 
 ```bash
-pip install -r requirements.txt
-gunicorn server:app --bind 0.0.0.0:8000
+npm install
+./dev.sh   # compila, aplica la migración D1 local y arranca wrangler dev en el puerto 8788
 ```
 
-La página principal está en http://127.0.0.1:8000/
-
-## Render
-
-`render.yaml` define el servicio web. El build instala `requirements.txt` y el arranque es:
-
-```bash
-gunicorn server:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
-```
-
-## Vercel
-
-Importa el repositorio en [vercel.com/new](https://vercel.com/new) con el plan Hobby. Vercel detecta Flask por la dependencia en `requirements.txt` y `pyproject.toml` (Python 3.12).
-
-`pyproject.toml` fija el entrypoint en `api.index:app`. El preset de Flask entrega cada petición a esa app con su ruta original, así que `vercel.json` no reescribe el tráfico: solo incluye `server.py` y `static/**` en la función y deja la duración máxima en 60 segundos. La caché sqlite se escribe en `CACHE_DIR` o, si no está definida, en `/tmp`.
+Pruebas de búsqueda: `python3 pruebas/evaluar.py <url> pruebas/nombres20.txt pruebas/ruido_ocr.txt pruebas/nombres_extra.txt` y `cd pruebas && node foto_eval.mjs <url>`.

@@ -1,5 +1,6 @@
 import { drawIcons } from './design.js';
 import { currentCards, initAccount, OCCASIONS, profile, SEASONS, STATUSES, statusOf, updateCards } from './collection.js';
+import { candidateQueries, readBarcodes, readLabel, wordsFromText } from './foto.js';
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -125,12 +126,51 @@ function clearLookup() {
   $('#ficha').replaceChildren();
 }
 
+function renderResults(results, message) {
+  $('#results').innerHTML = `<p class="muted">${esc(message)}</p>` + results.map(item =>
+    rowHTML(item, [item.brand, item.year].filter(Boolean).join(' · '), item.img, true)
+  ).join('');
+  $('#results').querySelectorAll('button').forEach((button, index) => {
+    button.onclick = () => loadFicha(results[index], button);
+  });
+}
+
+const resultKey = item => `${item.brand} ${item.name}`.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+// Busca varias consultas (código de barras y textos leídos de la foto) y junta los resultados sin repetir.
+async function searchCandidates(queries, barcodes, signal) {
+  const merged = [];
+  const seen = new Set();
+  for (const code of barcodes) {
+    try {
+      for (const item of (await api('/api/barcode?' + new URLSearchParams({ code }), signal)).results || []) {
+        const k = resultKey(item);
+        if (k && !seen.has(k)) { seen.add(k); merged.push(item); }
+      }
+    } catch { /* seguimos con el texto */ }
+  }
+  // Votos: una colonia que sale arriba con varias consultas candidatas sube en la lista.
+  const votes = new Map();
+  for (const q of queries) {
+    if (signal?.aborted) break;
+    let list = [];
+    try { list = (await api('/api/search?' + new URLSearchParams({ q, modo: 'foto' }), signal)).results || []; } catch { /* siguiente candidata */ }
+    list.slice(0, 8).forEach((item, i) => {
+      const k = resultKey(item);
+      if (!k || seen.has(k)) return;
+      if (!votes.has(k)) votes.set(k, { item, v: 0 });
+      votes.get(k).v += 1 / (i + 1);
+    });
+  }
+  for (const { item } of [...votes.values()].sort((a, b) => b.v - a.v)) merged.push(item);
+  return merged.slice(0, 20);
+}
+
 async function onFile(event) {
   const file = event.target.files[0];
   event.target.value = '';
   if (!file) return;
   const request = ++photoRequest;
-  const originalQuery = $('#q').value;
   clearLookup();
   photo = null;
   $('#preview').hidden = true;
@@ -147,38 +187,44 @@ async function onFile(event) {
   photo = resized;
   $('#preview').src = resized;
   $('#preview').hidden = false;
-  $('#ocrStatus').textContent = 'Leyendo la etiqueta… La primera vez puede tardar.';
+  $('#ocrStatus').textContent = 'Buscando el código de barras…';
+  let barcodes = [];
+  try {
+    const bitmap = await createImageBitmap(file);
+    barcodes = await readBarcodes(bitmap);
+    bitmap.close?.();
+  } catch { barcodes = []; }
+  if (request !== photoRequest) return;
+  $('#ocrStatus').textContent = barcodes.length
+    ? `Código de barras ${barcodes[0]}. Leyendo la etiqueta…`
+    : 'Leyendo la etiqueta… La primera vez puede tardar.';
+  let texts = [];
   try {
     const tesseract = await loadTesseract();
     if (request !== photoRequest) return;
-    const worker = await tesseract.createWorker('eng', tesseract.OEM.LSTM_ONLY, {
-      workerPath: tesseractPath + 'worker.min.js',
-      workerBlobURL: false,
-      corePath: tesseractPath,
-      langPath: tesseractPath,
-      cachePath: 'colonias-eng-4.0.0_best_int',
-      gzip: true,
-    });
-    let data;
-    try {
-      if (request !== photoRequest) return;
-      ({ data } = await worker.recognize(resized));
-    } finally {
-      await worker.terminate();
-    }
-    if (request !== photoRequest) return;
-    const guess = guessName(data.text);
-    if (!guess) {
-      $('#ocrStatus').textContent = 'No se ha podido leer la etiqueta. Escribe la marca y el nombre.';
-    } else if ($('#q').value === originalQuery && !activeRequest) {
-      $('#q').value = guess;
-      $('#ocrStatus').textContent = 'Revisa el texto y pulsa Buscar.';
-    } else {
-      $('#ocrStatus').textContent = `Texto de la etiqueta: «${guess}».`;
-    }
-  } catch {
-    if (request === photoRequest) $('#ocrStatus').textContent = 'No se ha podido leer la etiqueta. Escribe la marca y el nombre.';
+    texts = await readLabel(tesseract, resized);
+  } catch { texts = []; }
+  if (request !== photoRequest) return;
+  const candidates = candidateQueries(texts);
+  const guess = guessName(texts.join('\n'));
+  if (guess && !candidates.some(c => c.toLowerCase() === guess.toLowerCase())) candidates.unshift(guess);
+  if (!candidates.length && !barcodes.length) {
+    $('#ocrStatus').textContent = 'No se ha podido leer la etiqueta ni el código de barras. Escribe la marca y el nombre, o prueba con una foto de la caja por detrás.';
+    return;
   }
+  if (candidates.length && !$('#q').value.trim()) $('#q').value = candidates[0];
+  clearLookup();
+  const lookup = activeRequest = new AbortController();
+  $('#results').textContent = 'Buscando colonias…';
+  const results = await searchCandidates(candidates.slice(0, 4), barcodes, lookup.signal);
+  if (request !== photoRequest || lookup.signal.aborted) return;
+  const read = wordsFromText(texts.join(' ')).slice(0, 12).join(' ');
+  $('#ocrStatus').textContent = read ? `Texto leído en la foto: «${read}». Si no es correcto, corrígelo y pulsa Buscar.` : '';
+  if (!results.length) {
+    $('#results').textContent = 'No hemos reconocido la colonia en la foto. Corrige el texto y pulsa Buscar, o prueba con la caja por detrás (código de barras).';
+    return;
+  }
+  renderResults(results, 'Estas son las colonias que más se parecen a lo leído en la foto. Elige una.');
 }
 
 $('#bCam').onclick = () => $('#cam').click();
@@ -218,12 +264,7 @@ $('#searchForm').onsubmit = async event => {
       return;
     }
     const message = data.used && data.used !== query ? `Resultados para «${data.used}».` : 'Elige una colonia.';
-    $('#results').innerHTML = `<p class="muted">${esc(message)}</p>` + data.results.map(item =>
-      rowHTML(item, [item.brand, item.year].filter(Boolean).join(' · '), item.img, true)
-    ).join('');
-    $('#results').querySelectorAll('button').forEach((button, index) => {
-      button.onclick = () => loadFicha(data.results[index], button);
-    });
+    renderResults(data.results, message);
   } catch {
     if (!request.signal.aborted) $('#results').textContent = 'No se ha podido buscar. Comprueba la conexión e inténtalo de nuevo.';
   }
@@ -259,55 +300,38 @@ function pyramidHTML(pyramid) {
 
 function family(card) {
   if (typeof card.family === 'string') return card.family;
-  const name = card.data?.fragrantica?.family;
+  const name = card.data?.fragrantica?.family; // solo fichas guardadas antes de usar el catálogo abierto
   return typeof name === 'string' ? (Object.hasOwn(FAM, name) ? FAM[name] : name) : '';
-}
-
-function similarHTML(items, limit, empty) {
-  return Array.isArray(items) && items.length ? items.slice(0, limit).filter(Boolean).map(item =>
-    rowHTML(item, [item.brand, item.pct ? `${Math.round(item.pct)} % de parecido` : ''].filter(Boolean).join(' · '), item.img)
-  ).join('') : `<p class="muted">${empty}</p>`;
 }
 
 function fichaHTML(card, saved) {
   const data = card.data || {};
-  const f = data.fragrantica;
-  const p = data.parfumo;
+  const c = data.catalogo;
+  // Las fichas guardadas antes de este cambio traen las notas en data.fragrantica / data.parfumo: se siguen mostrando.
+  const legacy = data.fragrantica?.pyramid || data.parfumo?.pyramid;
   const olfactiveFamily = family(card);
-  const fNotes = pyramidHTML(f?.pyramid);
-  const pNotes = pyramidHTML(p?.pyramid);
-  const sources = [[f, 'Fragrantica'], [p, 'Parfumo']].map(([source, label]) => {
-    const url = safeUrl(source?.url);
-    return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : '';
-  }).join('');
-  let accords = '<p class="muted">Sin datos de acordes.</p>';
-  if (Array.isArray(f?.accords) && f.accords.length) {
-    accords = f.accords.filter(Boolean).map(accord => {
-      const width = Math.min(100, Math.max(0, Number(accord.w) || 0));
-      return `<div class="accord"><span aria-hidden="true" style="width:${width}%"></span>${esc(tr(accord.n))} · ${width} %</div>`;
-    }).join('') + '<p class="muted">Fuente: Fragrantica.</p>';
-  } else if (Array.isArray(p?.accords) && p.accords.length) {
-    accords = p.accords.map(accord => `<span class="chip">${esc(tr(accord))}</span>`).join('') +
-      '<p class="muted">Fuente: Parfumo.</p>';
-  }
+  const cNotes = pyramidHTML(c?.pyramid);
+  const lNotes = cNotes ? '' : pyramidHTML(legacy);
+  const label = typeof c?.label === 'string' ? c.label : '';
+  const url = safeUrl(c?.url);
+  const sources = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label || 'Fuente')}</a>` : '';
+  const accords = Array.isArray(c?.accords) && c.accords.length
+    ? c.accords.map(accord => `<span class="chip">${esc(tr(accord))}</span>`).join('') + `<p class="muted">Fuente: ${esc(label)}.</p>`
+    : '<p class="muted">Sin datos de acordes.</p>';
+  const notes = cNotes || lNotes;
 
   return `<article class="card">
     <h2 tabindex="-1">${esc(card.name)}</h2>
     <p class="muted">${esc([card.brand, card.year].filter(Boolean).join(' · '))}</p>
+    ${c?.tipo ? `<p class="muted">${esc(c.tipo)}</p>` : ''}
     ${imageHTML(card.photo || card.img, 'Foto del frasco', 'bottle-photo')}
     ${editorHTML(card, saved, olfactiveFamily)}
-    <details class="source-details"><summary>Notas y parecidos de las fuentes</summary>
+    <details class="source-details"><summary>Notas y datos de la fuente</summary>
     <h3>Acordes principales</h3>${accords}
     <h3>Pirámide olfativa</h3>
-    ${fNotes || pNotes ? (fNotes || pNotes) + `<p class="muted">Fuente · ${fNotes ? 'Fragrantica' : 'Parfumo'}</p>` : '<p class="muted">Sin datos de notas.</p>'}
-    ${fNotes && pNotes && p.pyramid.lineal ? `<details><summary>Notas según Parfumo</summary>${pNotes}</details>` : ''}
-    <h3>${data.self_cheap ? 'Posibles perfumes originales' : 'Perfumes parecidos'}</h3>
-    ${similarHTML(data.similar, 10, 'No se han encontrado perfumes parecidos.')}
-    <h3>Alternativas económicas</h3>
-    ${similarHTML(data.cheap, 12, 'No se han encontrado alternativas económicas.')}
-    <p class="muted">Parecidos según la comunidad de Parfumo.</p>
-    ${data.fragrantica_error || data.parfumo_error || p?.sim_error ? '<p class="muted">Algunas fuentes no han devuelto datos.</p>' : ''}
-    ${sources ? `<h3>Fuentes</h3><div class="sources">${sources}</div>` : ''}
+    ${notes ? notes + (cNotes && label ? `<p class="muted">Fuente · ${esc(label)}</p>` : '') : '<p class="muted">Sin datos de notas.</p>'}
+    ${sources ? `<h3>Fuente</h3><div class="sources">${sources}</div>` : ''}
+    <p class="muted">Datos del catálogo abierto: Scento (CC BY 4.0), Open Beauty Facts (ODbL), Wikidata (CC0) y la lista propia de Mis Colonias. <a href="/privacidad#fuentes">Más información</a>.</p>
     </details>
   </article>`;
 }
@@ -318,9 +342,9 @@ const options = (values, selected, empty) => (empty ? `<option value="">${esc(em
 
 function editorHTML(card, saved, olfactiveFamily) {
   const suggested = profile(card, olfactiveFamily);
-  const primaryNotes = card.data?.fragrantica?.pyramid;
-  const notes = card.notes ?? (Object.values(primaryNotes ?? {}).some(value => value?.length)
-    ? primaryNotes : card.data?.parfumo?.pyramid) ?? {};
+  const hasNotes = pyramid => Object.values(pyramid ?? {}).some(value => value?.length);
+  const notes = card.notes ?? [card.data?.catalogo?.pyramid, card.data?.fragrantica?.pyramid, card.data?.parfumo?.pyramid]
+    .find(hasNotes) ?? {};
   const noteInputs = [['salida', 'Salida'], ['corazon', 'Corazón'], ['fondo', 'Fondo'], ['lineal', 'Lineales']]
     .map(([key, label]) => `<label>${label}<input name="${key}" value="${esc(Array.isArray(notes[key]) ? notes[key].join(', ') : '')}" placeholder="Separadas por comas"></label>`).join('');
   return `<form class="editor">

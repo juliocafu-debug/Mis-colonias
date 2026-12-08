@@ -1,6 +1,6 @@
-const shell = 'colonias-shell-45c19990bdb04ff6';
+const shell = 'colonias-shell-8b9e52738d200ff6';
 const files = [
-  '/', '/app.js', '/storage.js', '/collection.js', '/design.js', '/style.css', '/manifest.json', '/icon.svg',
+  '/', '/app.js', '/foto.js', '/storage.js', '/collection.js', '/design.js', '/style.css', '/manifest.json', '/icon.svg',
   '/icon-180.png', '/icon-192.png', '/icon-512.png', '/theme.css',
 ];
 

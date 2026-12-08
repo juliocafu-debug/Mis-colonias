@@ -1,0 +1,4913 @@
+[
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Oro",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-oro/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de colonia concentrada Bleue",
+  "tipo": "agua de colonia concentrada",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-colonia-concentrada-bleue/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Colonia Kids Alvarez Gómez",
+  "tipo": "agua de colonia concentrada",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-colonia-kids-alvarez-gomez/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua fresca de baño Bergamota",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-bano-bergamota-2/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Yacht Marine Eau de Parfum",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/alvarez-gomez-yacht-marine-eau-de-parfum-30-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Golf Eau de Parfum",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/alvarez-gomez-golf-eau-de-parfum-30-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Flor de Iris",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-flores-flor-de-iris/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Luxury Berries of the forest",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/luxury-berries-of-the-forest-100-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Luxury Sweet Tobacco",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/luxury-sweet-tobacco-100-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Luxury Ebony Orchid",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/luxury-ebony-orchid-100-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Luxury Santal Redden",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/luxury-santal-redden-100-ml/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Flor de Naranjo",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/flor-de-naranjo-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Cuero",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-cuero/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Plata",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-plata/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Jazmín y Bergamota",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lata-de-agua-fresca-de-flores-jazmin-y-bergamota/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Verbena Fresca y Mandarina",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lata-de-agua-fresca-de-flores-verbena-fresca-y-mandarina/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Azahar",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lata-de-agua-fresca-de-flores-azahar/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Bergamota",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lata-de-agua-fresca-de-flores-bergamota/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua Fresca de Flores Verbena",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lata-de-agua-fresca-de-flores-verbena/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Titanio",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-titanio/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Bronce",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-bronce/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Platino",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-platinio/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Rubí",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-rubi/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Ágata",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-agata/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Amatista",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-amatista/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Cuarzo Rosa",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-cuarzo-rosa/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Turquesa Azul",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-turquesa-azul/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Jade Verde",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-jade-verde/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Opalo",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-opalo/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Ámbar",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-ambar/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Perfume Zafiro",
+  "tipo": "agua de perfume",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-perfume-zafiro/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Perfume de Vainilla",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/perfume-de-vainilla-tea-collection/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Perfume de Mora",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/perfume-de-mora-tea-collection/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Perfume de Mango",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/perfume-de-mango-tea-collection/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Perfume de Fresa",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/perfume-de-fresa-tea-collection/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Perfume de Coco",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/perfume-de-coco-tea-collection/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Verbena y azahar",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/verbena-y-azahar-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Magnolia Blanca",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/magnolia-blanca-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Lilas y mimosas",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/lilas-y-mimosas-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Jazmín de noche",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/jazmin-de-noche-150ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Jardín de té verde",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/jardin-de-te-verte-150ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Flores Blancas",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/flores-blancas-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Bergamota de Calabria",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/bergamota-de-calabria-150-ml-flores-mediterraneas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Colonia Concentrada Eau Fraîche",
+  "tipo": "agua de colonia concentrada",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-colonia-concentrada-eau-fraiche/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de Colonia Concentrada Eau d’ Orange",
+  "tipo": "agua de colonia concentrada",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-colonia-concentrada-eau-d-orange/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua fresca de Baño",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-bano/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua fresca de baño Verbena",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-verbena/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua fresca de Limón y Muguet",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-limon-y-muguet/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua fresca de baño Flor de Naranjo",
+  "tipo": "agua fresca",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-fresca-de-bano-flor-de-naranjo/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Alvarez Gómez",
+  "nombre": "Agua de colonia concentrada",
+  "tipo": "agua de colonia concentrada",
+  "genero": "",
+  "alias": [
+   "alvarez gomez",
+   "alvarez gomes"
+  ],
+  "fuente": "https://alvarezgomez.com/producto/agua-de-colonia-concentrada/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "1",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n1",
+   "n 1",
+   "caravan n 1"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n1.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "2",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n2",
+   "n 2",
+   "caravan n 2"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n2.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "3",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n3",
+   "n 3",
+   "caravan n 3"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n3.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "5",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n5",
+   "n 5",
+   "caravan n 5"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n5.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "7",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n7",
+   "n 7",
+   "caravan n 7"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n7.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "8",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n8",
+   "n 8",
+   "caravan n 8"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n8.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "9",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n9",
+   "n 9",
+   "caravan n 9"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n9.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "21",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n21",
+   "n 21",
+   "caravan n 21"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n21.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "22",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n22",
+   "n 22",
+   "caravan n 22"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n22.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "23",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n23",
+   "n 23",
+   "caravan n 23"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n23.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "24",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n24",
+   "n 24",
+   "caravan n 24"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n24.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "26",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n26",
+   "n 26",
+   "caravan n 26"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n26.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "27",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n27",
+   "n 27",
+   "caravan n 27"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n27.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "28",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n28",
+   "n 28",
+   "caravan n 28"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n28.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "29",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n29",
+   "n 29",
+   "caravan n 29"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n29.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "30",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n30",
+   "n 30",
+   "caravan n 30"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n30.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "31",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n31",
+   "n 31",
+   "caravan n 31"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n31.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "34",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n34",
+   "n 34",
+   "caravan n 34"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n34.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "35",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n35",
+   "n 35",
+   "caravan n 35"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n35.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "36",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n36",
+   "n 36",
+   "caravan n 36"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n36.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "37",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n37",
+   "n 37",
+   "caravan n 37"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n37.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "38",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n38",
+   "n 38",
+   "caravan n 38"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n38.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "39",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n39",
+   "n 39",
+   "caravan n 39"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n39.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "42",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n42",
+   "n 42",
+   "caravan n 42"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n42.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "43",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n43",
+   "n 43",
+   "caravan n 43"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n43.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "44",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n44",
+   "n 44",
+   "caravan n 44"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n44.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "45",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n45",
+   "n 45",
+   "caravan n 45"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n45.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "46",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n46",
+   "n 46",
+   "caravan n 46"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n46.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "47",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n47",
+   "n 47",
+   "caravan n 47"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n47.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "48",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n48",
+   "n 48",
+   "caravan n 48"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n48.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "49",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n49",
+   "n 49",
+   "caravan n 49"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n49.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "50",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n50",
+   "n 50",
+   "caravan n 50"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n50.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "80",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n80",
+   "n 80",
+   "caravan n 80"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n80.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "81",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n81",
+   "n 81",
+   "caravan n 81"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n81.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "82",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n82",
+   "n 82",
+   "caravan n 82"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n82.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "85",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n85",
+   "n 85",
+   "caravan n 85"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n85.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "87",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n87",
+   "n 87",
+   "caravan n 87"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n87.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "86",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n86",
+   "n 86",
+   "caravan n 86"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n86.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "88",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n88",
+   "n 88",
+   "caravan n 88"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n88.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "11",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n11",
+   "n 11",
+   "caravan n 11"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n11.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "12",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n12",
+   "n 12",
+   "caravan n 12"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n12.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "13",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n13",
+   "n 13",
+   "caravan n 13"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n13.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "14",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n14",
+   "n 14",
+   "caravan n 14"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n14.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "15",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n15",
+   "n 15",
+   "caravan n 15"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n15.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "16",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n16",
+   "n 16",
+   "caravan n 16"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n16.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "17",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n17",
+   "n 17",
+   "caravan n 17"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n17.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "19",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n19",
+   "n 19",
+   "caravan n 19"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n19.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "20",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n20",
+   "n 20",
+   "caravan n 20"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n20.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "53",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n53",
+   "n 53",
+   "caravan n 53"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n53.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "54",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n54",
+   "n 54",
+   "caravan n 54"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n54.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "55",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n55",
+   "n 55",
+   "caravan n 55"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n55.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "57",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n57",
+   "n 57",
+   "caravan n 57"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n57.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "58",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n58",
+   "n 58",
+   "caravan n 58"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n58.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "59",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n59",
+   "n 59",
+   "caravan n 59"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n59.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "60",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n60",
+   "n 60",
+   "caravan n 60"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n60.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "61",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n61",
+   "n 61",
+   "caravan n 61"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n61.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "62",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n62",
+   "n 62",
+   "caravan n 62"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n62.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "66",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n66",
+   "n 66",
+   "caravan n 66"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n66.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "70",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n70",
+   "n 70",
+   "caravan n 70"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n70.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "63",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n63",
+   "n 63",
+   "caravan n 63"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n63.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "18",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n18",
+   "n 18",
+   "caravan n 18"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n18.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Arome de Fleur Bergamota",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "aroma de fleur"
+  ],
+  "fuente": "https://www.caravanfragancias.es/arome-de-fleur-bergamota.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Arome de Fleur Bouquet Bleu",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "aroma de fleur"
+  ],
+  "fuente": "https://www.caravanfragancias.es/arome-de-fleur-bouquet-bleu.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Arome de Fleur Flores Blancas",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "aroma de fleur"
+  ],
+  "fuente": "https://www.caravanfragancias.es/arome-de-fleur-flores-blancas.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Arome de Fleur Neroli",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "aroma de fleur"
+  ],
+  "fuente": "https://www.caravanfragancias.es/arome-de-fleur-neroli.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Arome de Fleur Verbena",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "aroma de fleur"
+  ],
+  "fuente": "https://www.caravanfragancias.es/arome-de-fleur-verbena.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Orange Petit Grain",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-orange-petit-grain.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Musk Lemon",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-musk-lemon.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Lime Pepper",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-lime-pepper.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Citron Menthe",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-citron-menthe.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Verbena Lime",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-verbena-lime.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "Green Bergamot Mandarin",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "caravan green"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-green-bergamot-mandarin.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "64",
+  "tipo": "perfume",
+  "genero": "hombre",
+  "alias": [
+   "n64",
+   "n 64",
+   "caravan n 64"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n64.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "91",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n91",
+   "n 91",
+   "caravan n 91"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n91.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Caravan",
+  "nombre": "90",
+  "tipo": "perfume",
+  "genero": "mujer",
+  "alias": [
+   "n90",
+   "n 90",
+   "caravan n 90"
+  ],
+  "fuente": "https://www.caravanfragancias.es/caravan-n90.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "013 Sunny Riviera",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/013-sunny-riviera",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "233 Desert Spirit",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/233-desert-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "145 Dark Temptation",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/145-dark-temptation",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "086 Rebel Rebel",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/086-rebel-rebel",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "166 Pearl Chic",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/166-pearl-chic",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "305 Bold Together",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/305-bold-together",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "269 Just For Heroes",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/269-just-for-heroes",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "784 Cachemire",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/784-cachemire",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "144 Luminous Joy",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/144-luminous-joy",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "584 Tonka",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/584-tonka",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "189 Marine Melody",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/189-marine-melody",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "079 Rock 'n' Romance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/079-rock-n-romance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "219 Scent of Gold",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/219-scent-of-gold",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "110 Soft Whisper",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/110-soft-whisper",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "077 Classic Charm",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/077-classic-charm",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "173 Forbidden Elixir",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/173-forbidden-elixir",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "126 Pink Oasis",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/126-pink-oasis",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "729 Caramel Sublime",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/729-caramel-sublime",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "237 Lucky Number",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/237-lucky-number",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "033 Celestial Odyssey",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/033-celestial-odyssey",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "226 Sea Spirit",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/226-sea-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "241 Spiced Gentleman",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/241-spiced-gentleman",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "187 Solar Elegance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/187-solar-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "262 Vitality Rush",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/262-vitality-rush",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "264 Sensual Earth",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/264-sensual-earth",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "383 Cuir",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/383-cuir",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "095 Forbidden Elegance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/095-forbidden-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "684 Vanille Noire",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/684-vainille-noire",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "278 Campus Hero",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/278-campus-hero",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "059 Song of Freedom",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/059-song-of-freedom",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "411 Everlasting Charm",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/411-everlasting-charm",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "425 Light & Contrasts",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/425-light-contrasts",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "150 Golden Opulence",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/150-golden-opulence",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "140 Parisian Affair",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/140-parisian-affair",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "239 Elegant Fusion",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/239-elegant-fusion",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "408 Poetic Punk",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/408-poetic-punk",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "227 New Dandy",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/227-new-dandy",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "759 Crème Caramélisée",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/759-creme-caramelisee",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "017 Oriental Nectar",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/017-oriental-nectar",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "266 Cosmos Explosion",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/266-cosmos-explosion",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "330 Wild Current",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/330-wild-current",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "016 Tender Muse",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/016-tender-muse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "433 Cupido",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/433-cupido",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "088 Divine Goddess",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/088-divine-goddess",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "101 Iconic Elegance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/101-iconic-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "054 My Muse",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/054-my-muse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "416 Celestial Enigma",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/416-celestial-enigma",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "232 Nomadic Spirit",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/232-nomadic-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "257 Navy Mystique",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/257-navy-mystique",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "073 Narcotic Garden",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/073-narcotic-garden",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "168 Mrs. Power",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/168-mrs-power",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "188 Serpintine",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/188-serpintine",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "211 Shadow Nectar",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/211-shadow-nectar",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "058 Tempted to Touch",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/058-tempted-to-touch",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "107 Oriental Euphoria",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/107-oriental-euphoria",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "139 Magical Night",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/139-magical-night",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "726 Tropique Absolu",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/726-tropique-absolu",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "039 Sugar Kiss",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/039-sugar-kiss",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "324 Seductive Paradise",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/324-seductive-paradise",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "768 Vanille Arabe",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/768-vanille-arabe",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "710 Monoï",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/710-monoi",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "128 Cosmic Kiss",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/128-cosmic-kiss",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "038 Afterwork Cocktail",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/038-afterwork-cocktail",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "328 Warrior's Glory",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/328-warriors-glory",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "422 Today & Tomorrow",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/422-today-tomorrow",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "127 Eternal Amour",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/127-eternal-amour",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "255 City Lights",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/255-city-lights",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "192 Lethal Attraction",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/192-lethal-attraction",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "137 Pure Nature",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/137-pure-nature",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "384 Charm of the Night",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/384-charm-of-the-night",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "251 Sensual Enigma",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/251-sensual-enigma",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "231 Pacific Coast",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/231-pacific-coast",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "165 Innocent Allure",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/165-innocent-allure",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "052 Extravagant Bouquet",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/052-extravagant-bouquet",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "984 Café",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/984-cafe",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "027 Simple Elegance",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/027-simple-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "758 Marshmallow Tentation",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/758-marshmallow-tentation",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "012 Solar Dynamo",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/012-solar-dynamo",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "407 Opulent Bouquet",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/407-opulent-bouquet",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "415 Seductive Intrigue",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/415-seductive-intrigue",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "087 Into the Night",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/087-into-the-night",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "159 Daring Diva",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/159-daring-diva",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "719 Bergamote",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/719-bergamote",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "122 Dreamy Holiday",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/122-dreamy-holiday",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "757 Vanille Extase",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/757-vanille-extase",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "185 Drop of Life",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/185-drop-of-life",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "085 Amorous Bliss",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/085-amorous-bliss",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "009 High Society",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/009-high-society",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "413 Eternal Connection",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/413-eternal-connection",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "427 I'm Fabolous",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/427-im-fabolous",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "783 Tabac",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/783-tabac",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "106 Downtown Delight",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/106-downtown-delight",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "319 Night Warrior",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/319-night-warrior",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "263 Exclusive Legacy",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/263-exclusive-legacy",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "229 Seduction Wave",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/229-seduction-wave",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "302 Midnight Pulse",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/302-midnight-pulse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "248 Intrepid Spirit",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/248-intrepid-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "322 Expedition Journey",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/322-expedition-journey",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "064 Lady Radiance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/064-lady-radiance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "300 Wild Instinct",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/300-wild-instinct",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "208 Smoky Tempest",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/208-smoky-tempest",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "428 Flirt Vibes",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/428-flirt-vibes",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "015 Manhattan Muse",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/015-manhattan-muse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "004 Radiant Bloom",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/004-radiant-bloom",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "715 Cèdre",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/715-cedre",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "340 Black Nightfall",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/340-black-nightfall",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "002 Fresh Oasis",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/002-fresh-oasis",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "430 Radical Soirée",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/430-radical-soiree",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "484 Fleur d'oranger",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/484-fleur-d-oranger",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "176 Pure Crush",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/176-pure-crush",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "338 Ego Luxe",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/338-ego-luxe",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "735 Santal Majestueux",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/735-santal-majestueux",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "725 Blanche Pivoine",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/725-blanche-pivoine",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "276 Epic Icon",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/276-epic-icon",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "336 Golden Majesty",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/336-golden-majesty",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "270 High Class",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/270-high-class",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "304 Neon Flair",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/304-neon-flair",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "320 Imperial Command",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/320-imperial-command",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "321 Eternal Roots",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/321-eternal-roots",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "329 Future Sensation",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/329-future-sensation",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "254 Marine Elegance",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/254-marine-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "076 Passion is Red",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/076-passion-is-red",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "450 Golden Seduction",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/450-golden-seduction",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "049 Infinite Desire",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/049-infinite-desire",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "283 Oud",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/283-oud",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "713 Citrus Vert",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/713-citrus-vert",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "414 Crush Glow",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/414-crush-glow",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "274 Spy Noir",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/274-spy-noir",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "179 Romantic Rose",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/179-romantic-rose",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "171 Beach Escape",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/171-beach-escape",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "082 Satin Shine",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/082-satin-shine",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "417 Sparkling Cascade",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/417-sparkling-cascade",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "272 Midnight Dream",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/272-midnight-dream",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "451 Sweet Explosion",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/451-sweet-explosion",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "760 Pistache Glacée",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/760-pistache-glacee",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "727 Encens Royal",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/727-encens-royal",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "420 Roman Sunrise",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/floraldoux-420",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "409 Enchanted Garden",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/409-enchanted-garden",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "065 Rebel Spirit",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/065-rebel-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "439 Blossom",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/439-blossom",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "221 Sea Sparkle",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/221-sea-sparkle",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "271 Electric Magnetism",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/271-electric-magnetism",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "723 Pamplemousse",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/723-pamplemousse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "295 Forbidden Desire",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/295-forbidden-desire",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "418 Floral Freedom",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/418-floral-freedom",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "711 Marin",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/711-marin",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "352 Cool Essence",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/352-cool-essence",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "332 Dynamic Nexus",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/332-dynamic-nexus",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "406 Botanical Elegance",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/406-botanical-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "733 Limette Éclatante",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/733-limette-eclatante",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "767 Rose Mystique",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/767-rose-mystique",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "313 Party Fever",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/313-party-fever",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "046 Eternal Sunshine",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/046-eternal-sunshine",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "333 Forest Breeze",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/333-forest-breeze",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "019 Fairy Spell",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/019-fairy-spell",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "094 Burning Ruby",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/094-burning-ruby",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "429 Floral Zen",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/429-floral-zen",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "766 Saphir Marin",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/766-saphir-marin",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "062 Morning Garden",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/062-morning-garden",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "347 Intense Seduction",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/347-intense-seduction",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "056 Parisian Chic",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/056-parisian-chic",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "426 Baroque Reverence",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/426-baroque-reverence",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "424 Fresh Rider",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/424-fresh-rider",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "343 Unlimited Ambition",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/343-unlimited-ambition",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "434 Vibrant Empower",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/434-vibrant-empower",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "720 Liqueur Rouge",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/720-liqueur-rouge",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "712 Bois d'or",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/712-bois-d-or",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "060 Sweet Elixir",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/060-sweet-elixir",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "753 Jasmin de Minuit",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/753-jasmin-de-minuit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "412 Just Us",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/412-just-us",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "773 Mangue Tropicale",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/773-mangue-tropicale",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "344 Invincible Energy",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/344-invincible-energy",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "431 Intimate Revelation",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/431-intimate-revelation",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "446 Velvet Sky",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/446-velvet-sky",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "160 Wild Sensuality",
+  "tipo": "citrus",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/160-wild-sensuality",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "744 Sauge Salée",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/744-sauge-salee",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "739 Éclat de Rose",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/739-eclat-de-rose",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "331 Heroic Spirit",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/331-heroic-spirit",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "771 Coco d'Été",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/771-coco-dete",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "770 Banane Liquoreuse",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/770-banane-liquoreuse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "769 Sultan Impérial",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/769-sultan-imperial",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "722 Douce Violette",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/722-douce-violette",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "419 Dark Embrace",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/419-dark-embrace",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "772 Fleur de Tahití",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/772-fleur-de-tahiti",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "763 Cerise Fatale",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/763-cerise-fatale",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "442 Royal Garden",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/442-royal-garden",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "341 Intense Eclipse",
+  "tipo": "eau de parfum",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/341-intense-eclipse",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "345 Wild Nature",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/345-wild-nature",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "716 Cristal de Sel",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/716-cristal-de-sel",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "200 Silver Edge",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/200-silver-edge",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "781 Tarte Fondante",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/781-tarte-fondante",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "445 Tender Bloom",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/445-tender-bloom",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "225 Glacial Spring",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/225-glacial-spring",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "782 Crème de Cacao",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/782-creme-de-cacao",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "749 Mandarine Vibrante",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/749-mandarine-vibrante",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "141 Lover's Alchemy",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/141-lovers-alchemy",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "485 Fumée Noire",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/485-fumee-noir",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "432 Intense Onyx",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/432-intense-onyx",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "250 Timeless Heritage",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/250-timeless-heritage",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "196 Shooting Star",
+  "tipo": "citrus",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/196-shooting-star",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "778 Café Délice",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/778-cafe-delice",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "754 Cardamome Splendide",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/754-cardamome-splendide",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "750 Rêve de Neroli",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/750-reve-de-neroli",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "734 Soleil Exotique",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/734-soleil-exotique",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "440 Aqua Fresh",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/440-aqua-fresh",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "752 Patchouli Secret",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/752-patchouli-secret",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "764 Cacao Ébène",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/764-cacao-ebene",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "348 Salted Wave",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/348-salted-wave",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "747 Soleil de Lavande",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/747-soleil-de-lavande",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "721 Volcan Ardent",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/721-volcan-ardent",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "730 Iris Captivant",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/730-iris-captivant",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "337 Elite Maverick",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/337-elite-maverick",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "454 Velvet Petals",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/454-velvet-petals",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "983 Rose",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/983-rose",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "351 Emerald Woods",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/351-emerald-woods",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "453 Solar Power",
+  "tipo": "eau de parfum",
+  "genero": "mujer",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/453-solar-power",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "751 Peau Satinée",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/751-peau-satinee",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "745 Mystère Fruité",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/745-mystere-fruite",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "740 Bouquet Rebelle",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/740-bouquet-rebelle",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "438 Obsessive Dream",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/438-obsessive-dream",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "762 Oud Passion",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/762-oud-passion",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "765 Bois Lumière",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/765-bois-lumiere",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "342 Iron Surge",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/342-iron-surge",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "339 Forest Enigma",
+  "tipo": "citrus",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/339-forest-enigma",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "449 Mystic Halo",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/449-mystic-halo",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "350 Sacred Desire",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/350-sacred-desire",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "724 Fleur de Safran",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/724-fleur-de-safran",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "732 Cœur de Cardamome",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/732-coeur-de-cardamome",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "780 Ambre Sauvage",
+  "tipo": "eau de parfum",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/780-ambre-sauvage",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "748 Tonka Fizz",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/748-tonka-fizz",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "746 Jardin d'Or",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/746-jardin-dor",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "738 Pêche Veloutée",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/738-peche-veloutee",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "731 Mousse Dorée",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/731-mousse-doree",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "435 Blooming Elegance",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/435-blooming-elegance",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "755 Argent Précieux",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/755-argent-precieux",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "742 Voile de Muguet",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/742-voile-de-muguet",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "743 Trésor de Safran",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/743-tresor-de-safran",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "448 Quiet Heritage",
+  "tipo": "",
+  "genero": "",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/448-quiet-heritage",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Equivalenza",
+  "nombre": "346 Summer Solstice",
+  "tipo": "citrus",
+  "genero": "hombre",
+  "alias": [],
+  "fuente": "https://equivalenza.com/products/346-summer-solstice",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Enigma",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-enigma/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Codice",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-codice/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Flor de Naranjo y Nardo",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-flor-de-naranjo-y-nardo/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Butterfly",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-butterfly/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Araya",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-araya/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Amara",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-amara/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Kaos Intense",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-kaos-intense/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon X",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-x/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon For Me",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-for-me/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Divana",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-divana-instituto-espanol/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Flow",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-flow/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Antartico",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-antartico/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Soy Yo",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-soy-yo/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Scarlet Opal",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-scarlet-opal/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Only Man",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-only-man/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Queen",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-queen/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Galaxy Girl",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-galaxy-girl/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Paradise",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-paradise/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas Frescas Familia",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-frescas-familia/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Galaxy",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-galaxy/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Kaos",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-kaos/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Le Sublime",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-le-sublime/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Star",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-star/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Peonía",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-peonia/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Intenso",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-intenso/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Pink",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-pink/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Hombre",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-hombre/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Divina",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-divina/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon King",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-king/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Indómito",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-indomito/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Classic",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-classic/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Sport",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-sport/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Gold",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-gold/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Hombre",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-hombre/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Gold Ocean",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-gold-ocean/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Blue",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-blue/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas Frescas Baby",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-frescas-baby/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas Frescas Hombre",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-frescas-hombre/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas de Oro Sport",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-de-oro-sport/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Agua de Colonia Gotitas de Oro",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/agua-de-colonia-gotitas-de-oro/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Agua de Rosas",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/agua-de-rosas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas de Oro Clásica",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-de-oroclasica/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Gardenias",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-gardenias/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Rosas",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-rosas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Rosè",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-rose/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Azahar",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-azahar/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Oh My God !!",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-oh-my-god/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Chicca Bonita",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-chicca-bonita/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Rosas Blancas",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-rosas-blancas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Azul Fresh",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-azul-fresh/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Primavera",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-primavera/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Bella",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-bella/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Aire de Sevilla Si Quiero",
+  "tipo": "",
+  "genero": "mujer",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/aire-de-sevilla-si-quiero/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Gotas Frescas",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/gotas-frescas/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Instituto Español",
+  "nombre": "Poseidon Deep",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "instituto espanol"
+  ],
+  "fuente": "https://institutoespanol.com/producto/poseidon-deep/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Agua Brava",
+  "tipo": "colonia absoluta",
+  "genero": "unisex",
+  "alias": [
+   "aqua brava",
+   "agua brava puig",
+   "colonias absolutas puig"
+  ],
+  "fuente": "https://coloniasabsolutas.puig.com/es/en/fragrance/p/agua-brava--000000000065200369",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Agua Lavanda Iris",
+  "tipo": "colonia absoluta",
+  "genero": "",
+  "alias": [
+   "colonias absolutas puig"
+  ],
+  "fuente": "https://www.puig.com/es/colonias-absolutas-puig/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Agua Noble",
+  "tipo": "colonia absoluta",
+  "genero": "",
+  "alias": [
+   "colonias absolutas puig"
+  ],
+  "fuente": "https://www.puig.com/es/colonias-absolutas-puig/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Agua Mediterránea",
+  "tipo": "colonia absoluta",
+  "genero": "",
+  "alias": [
+   "agua mediterranea",
+   "colonias absolutas puig"
+  ],
+  "fuente": "https://www.puig.com/es/colonias-absolutas-puig/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Agua Lavanda",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "agua lavanda puig",
+   "lavanda puig"
+  ],
+  "fuente": "https://www.puig.com/es/colonias-absolutas-puig/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Puig",
+  "nombre": "Quorum",
+  "tipo": "",
+  "genero": "hombre",
+  "alias": [
+   "antonio puig quorum"
+  ],
+  "fuente": "https://uploads.puig.com/uploads/PUIG_ANNUAL_REPORT_SPA_2b5332f0ff.pdf",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Nenuco",
+  "nombre": "Agua de Colonia Classic",
+  "tipo": "agua de colonia",
+  "genero": "",
+  "alias": [
+   "nenuco agua de colonia",
+   "colonia nenuco"
+  ],
+  "fuente": "https://www.nenuco.es/productos/gama-classic/agua-de-colonia-classic/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Nenuco",
+  "nombre": "Agua de Colonia Spray",
+  "tipo": "agua de colonia",
+  "genero": "",
+  "alias": [
+   "nenuco spray"
+  ],
+  "fuente": "https://www.nenuco.es/productos/colonias/",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Rubi",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/rubi.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Noches de Paris",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/noches-de-paris.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir-29",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/saphir-29.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Agua de Mayo",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/agua-de-mayo.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir 40",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/saphir-40.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir Elle",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/saphir-elle.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir Woman",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/saphir-woman.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Elegance",
+  "tipo": "eau de toilette",
+  "genero": "mujer",
+  "alias": [
+   "les jours woman"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-woman/elegance.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Select Man",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/select-man.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Ved Man",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/ved-man.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Boxes Dynamic",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/boxes-dynamic.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Absolute",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/absolute.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Alone",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/alone.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Agua Mayo para Hombre",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/agua-mayo-cro.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Boxes de Saphir",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/boxes-de-saphir.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Excentric Man",
+  "tipo": "eau de toilette",
+  "genero": "hombre",
+  "alias": [
+   "les jours man"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/les-jours-man/brotes-man.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Coral Garden",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/coral-garden.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Barock & Roll",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/barock-roll.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Satin Dolls",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/satin-dolls.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Face to Face",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/face-to-face.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Butterfly Dreams",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/butterfly-dreams.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Black Diamond",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/black-diamond.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Orient Bloom",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/orient-bloom.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Hannibal Laguna",
+  "nombre": "Legend of Flowers",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/hannibal-laguna/legend-of-flowers.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "Seducteur",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-seducteur.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "Classique",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-classique.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "Provence",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-provence.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "Côte d'Azur",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-cote-d-azur.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "Porto Vecchio",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-porto-vecchio.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Pertegaz",
+  "nombre": "San Martino",
+  "tipo": "",
+  "genero": "",
+  "alias": [
+   "saphir"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/pertegaz-parfums/pertegaz-san-martino.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Petit Grain",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-petit-grain.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Bergamota de Calabria",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-bergamota-de-calabria.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Azahar Aromatic Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-azahar-aromatic-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Mango Juice Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-mango-juice-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Verbena Flowers",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-verbena-flowers.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Musk White Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-musk-white-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Nata y Fresa Cream Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-nata-y-fresa-cream-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Fresa",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-fresa.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Te Verde Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-te-verde-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Coco Fruits",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-coco-fruits.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Vainilla",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-vainilla.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Mora",
+  "tipo": "colonia",
+  "genero": "",
+  "alias": [
+   "fruits attraction"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/fruits-attraction/frasco-100ml-mora.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir Kids Silver",
+  "tipo": "colonia",
+  "genero": "infantil",
+  "alias": [
+   "junior",
+   "kids"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/junior-fragrancies/saphir-kids-silver-300ml.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir Kids Pink",
+  "tipo": "colonia",
+  "genero": "infantil",
+  "alias": [
+   "junior",
+   "kids"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/junior-fragrancies/saphir-kids-pink.html",
+  "fecha": "2026-12-08"
+ },
+ {
+  "marca": "Saphir",
+  "nombre": "Saphir Kids Blue",
+  "tipo": "colonia",
+  "genero": "infantil",
+  "alias": [
+   "junior",
+   "kids"
+  ],
+  "fuente": "https://www.saphirparfums.com/en/junior-fragrancies/saphir-kids-blue-300ml.html",
+  "fecha": "2026-12-08"
+ }
+]

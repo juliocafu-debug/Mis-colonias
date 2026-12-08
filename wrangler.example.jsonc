@@ -8,7 +8,6 @@
   ],
   "vars": {
     "AUTH_ORIGIN": "https://colonias.miscafelitos.com",
-    "SEARCH_ORIGIN": "https://mis-colonias.vercel.app",
     "LOCAL_LOGIN": "false"
   },
   "assets": {
