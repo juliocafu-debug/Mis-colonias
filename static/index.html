@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="Guarda tu colección de colonias, consulta sus notas olfativas y encuentra parecidos.">
   <meta name="theme-color" content="#35221c">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -105,5 +106,14 @@
       <button type="button" class="btn sec" id="bDismiss">Cerrar aviso</button>
     </aside>
   </main>
+  <dialog id="deviceImport" class="card device-import" aria-labelledby="deviceImportTitle" aria-describedby="deviceImportCount">
+    <h2 id="deviceImportTitle">Fichas de este dispositivo</h2>
+    <p id="deviceImportCount"></p>
+    <form method="dialog" class="actions flex flex-wrap">
+      <button type="submit" class="btn" value="upload">Subirlas a mi cuenta</button>
+      <button type="submit" class="btn sec" value="keep">Dejarlas solo en este dispositivo</button>
+      <button type="submit" class="btn sec" value="later" autofocus>Decidir más tarde</button>
+    </form>
+  </dialog>
 </body>
 </html>

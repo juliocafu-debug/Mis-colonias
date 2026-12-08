@@ -81,12 +81,13 @@ function imageHTML(value, alt, className = '') {
   return src ? `<img class="${className}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy">` : '';
 }
 
+const tesseractPath = '/vendor/tesseract/';
 let tesseractReady;
 function loadTesseract() {
   if (!tesseractReady) {
     tesseractReady = new Promise((resolve, reject) => {
       const script = document.createElement('script');
-      script.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+      script.src = tesseractPath + 'tesseract.min.js';
       script.onload = () => window.Tesseract ? resolve(window.Tesseract) : reject(new Error());
       script.onerror = () => { script.remove(); reject(new Error()); };
       document.head.append(script);
@@ -150,7 +151,21 @@ async function onFile(event) {
   try {
     const tesseract = await loadTesseract();
     if (request !== photoRequest) return;
-    const { data } = await tesseract.recognize(resized, 'eng');
+    const worker = await tesseract.createWorker('eng', tesseract.OEM.LSTM_ONLY, {
+      workerPath: tesseractPath + 'worker.min.js',
+      workerBlobURL: false,
+      corePath: tesseractPath,
+      langPath: tesseractPath,
+      cachePath: 'colonias-eng-4.0.0_best_int',
+      gzip: true,
+    });
+    let data;
+    try {
+      if (request !== photoRequest) return;
+      ({ data } = await worker.recognize(resized));
+    } finally {
+      await worker.terminate();
+    }
     if (request !== photoRequest) return;
     const guess = guessName(data.text);
     if (!guess) {

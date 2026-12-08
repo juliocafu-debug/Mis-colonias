@@ -1,0 +1,4 @@
+English LSTM model: eng.traineddata.gz
+Source: https://github.com/naptha/tessdata/tree/gh-pages/4.0.0_best_int
+Model license: Apache-2.0 (text in LICENSE-Tesseract.js-core.txt).
+Distribution: @tesseract.js-data/eng@1.0.0 (npm package metadata declares MIT).

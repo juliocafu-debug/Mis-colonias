@@ -1,9 +1,9 @@
+import { securityHeaders } from './security-headers.js';
 import { account, development, finishGoogle, googleEnabled, localLogin, logout, startGoogle, token } from './auth.js';
 
 const privateHeaders = {
   'Cache-Control': 'no-store',
   'Referrer-Policy': 'no-referrer',
-  'X-Content-Type-Options': 'nosniff',
 };
 const json = (body, status = 200) => Response.json(body, { status, headers: privateHeaders });
 const missing = () => json({ error: 'No encontrado.' }, 404);
@@ -133,12 +133,11 @@ async function handle(request, env) {
       return json({ error: 'Buscador no disponible.' }, 502);
     }
   }
-  if (method === 'GET' && (path === '/privacidad' || path === '/privacidad/')) {
-    const response = await env.ASSETS.fetch(new Request(new URL('/privacidad.html', url)));
-    return new Response(response.body, { status: response.status, headers: response.headers });
+  if (['GET', 'HEAD'].includes(method) && (path === '/privacidad' || path === '/privacidad/')) {
+    return env.ASSETS.fetch(new Request(new URL('/privacidad', url), { method }));
   }
-  if (method === 'GET' && /^\/s\/[^/]+$/.test(path)) {
-    const response = await env.ASSETS.fetch(new Request(new URL('/shared.html', url)));
+  if (['GET', 'HEAD'].includes(method) && /^\/s\/[^/]+$/.test(path)) {
+    const response = await env.ASSETS.fetch(new Request(new URL('/shared', url), { method }));
     const headers = new Headers(response.headers);
     for (const [key, value] of Object.entries(privateHeaders)) headers.set(key, value);
     return new Response(response.body, { status: response.status, headers });
@@ -182,10 +181,17 @@ async function handle(request, env) {
 
 export default {
   async fetch(request, env) {
-    try { return await handle(request, env); }
+    let response;
+    try { response = await handle(request, env); }
     catch (error) {
       console.error(error);
-      return json({ error: 'Servicio temporalmente no disponible.' }, 503);
+      response = json({ error: 'Servicio temporalmente no disponible.' }, 503);
     }
+    const secured = new Response(response.body, response);
+    const privateResponse = response.headers.get('Referrer-Policy') === 'no-referrer';
+    for (const [name, value] of Object.entries(securityHeaders)) {
+      if (name !== 'Referrer-Policy' || !privateResponse) secured.headers.set(name, value);
+    }
+    return secured;
   },
 };

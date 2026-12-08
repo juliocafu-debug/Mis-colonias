@@ -223,3 +223,16 @@ legend, summary { font-weight: 650; }
 .privacy { max-width: 42rem; padding-bottom: 3rem; }
 .privacy h3 { margin-top: 1.6rem; }
 header a { color: inherit; display: flex; }
+
+.device-import {
+  position: fixed;
+  inset: 0;
+  width: min(32rem, calc(100% - 2 * var(--gutter)));
+  max-height: calc(100% - 2 * var(--gutter));
+  margin: auto;
+  overflow: auto;
+  color: var(--ink);
+  background: var(--paper);
+}
+.device-import:not([open]) { display: none; }
+.device-import::backdrop { background: rgb(0 0 0 / 45%); }

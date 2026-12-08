@@ -2,7 +2,10 @@
   "name": "mis-colonias",
   "private": true,
   "type": "module",
-  "scripts": { "build": "tailwindcss -i ./theme.css -o ./static/theme.css --minify" },
+  "scripts": {
+    "build": "tailwindcss -i ./theme.css -o ./static/theme.css --minify && node scripts/build-shell.mjs",
+    "vendor:tesseract": "npm install --prefix .wrangler/tesseract --ignore-scripts --no-audit --no-fund --save-exact tesseract.js@5.1.1 tesseract.js-core@5.1.1 @tesseract.js-data/eng@1.0.0 && node scripts/vendor-tesseract.mjs"
+  },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",
     "daisyui": "^5.0.0",

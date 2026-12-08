@@ -1,17 +1,13 @@
-const shell = 'colonias-shell-v1';
+const shell = 'colonias-shell-45c19990bdb04ff6';
 const files = [
   '/', '/app.js', '/storage.js', '/collection.js', '/design.js', '/style.css', '/manifest.json', '/icon.svg',
-  '/icon-180.png', '/icon-192.png', '/icon-512.png',
+  '/icon-180.png', '/icon-192.png', '/icon-512.png', '/theme.css',
 ];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(shell);
-    await cache.addAll(files);
-    for (const file of ['/theme.css']) {
-      const response = await fetch(file, { cache: 'reload' });
-      if (response.ok) await cache.put(file, response);
-    }
+    await cache.addAll(files.map(path => new Request(path, { cache: 'reload' })));
     await self.skipWaiting();
   })());
 });
@@ -28,9 +24,21 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin ||
       url.pathname.startsWith('/api/') || url.pathname.startsWith('/s/')) return;
-  if (request.mode === 'navigate' && url.pathname === '/') {
-    event.respondWith(fetch(request).catch(() => caches.match('/')));
-  } else if (files.includes(url.pathname) || ['/theme.css'].includes(url.pathname)) {
-    event.respondWith((async () => (await caches.match(url.pathname)) || fetch(request))());
-  }
+  if (!files.includes(url.pathname) || (url.pathname === '/' && request.mode !== 'navigate')) return;
+  event.respondWith((async () => {
+    const cache = await caches.open(shell);
+    let response;
+    try {
+      response = await fetch(request, { cache: 'no-cache' });
+    } catch (error) {
+      const cached = await cache.match(url.pathname);
+      if (cached) return cached;
+      throw error;
+    }
+    if (response.ok) {
+      try { await cache.put(url.pathname, response.clone()); }
+      catch (error) { console.warn('No se pudo actualizar la caché del shell.', error); }
+    }
+    return response;
+  })());
 });

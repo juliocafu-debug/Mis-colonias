@@ -7,6 +7,8 @@ let session;
 let syncing;
 let syncAgain = false;
 let identityCheck = 0;
+const importDecision = ['device-import-decision'];
+const deferredImports = new Set();
 
 export const currentCards = () => allCards(accountId);
 export const SEASONS = ['Todo el año', 'Primavera', 'Verano', 'Otoño', 'Invierno'];
@@ -55,6 +57,10 @@ function adoptSession(value) {
   identityCheck++;
   const next = value?.user?.id ?? null;
   const changed = next !== accountId;
+  if (changed) {
+    $('#deviceImport').close();
+    deferredImports.delete(accountId);
+  }
   accountId = next;
   session = value;
   if (accountId) localStorage.setItem(accountKey, accountId);
@@ -115,10 +121,45 @@ async function cachePhoto(path, signal, owner) {
   });
 }
 
+function askDeviceImport(owner, count) {
+  const dialog = $('#deviceImport');
+  if (owner !== accountId || dialog.open || deferredImports.has(owner)) return;
+  $('#deviceImportCount').textContent = count === 1
+    ? 'Hay 1 ficha en este dispositivo. ¿Quieres subirla a tu cuenta?'
+    : `Hay ${count} fichas en este dispositivo. ¿Quieres subirlas a tu cuenta?`;
+  dialog.oncancel = () => deferredImports.add(owner);
+  dialog.querySelector('form').onsubmit = async event => {
+    event.preventDefault();
+    const decision = event.submitter?.value;
+    if (owner !== accountId || !decision) return;
+    deferredImports.add(owner);
+    dialog.close();
+    if (decision === 'later') return;
+    try {
+      await serialize(async () => {
+        if (owner !== accountId || await getState(owner, importDecision)) return;
+        await setState(owner, importDecision, decision);
+      });
+    } catch {
+      deferredImports.delete(owner);
+      if (owner === accountId) notify('No se ha podido guardar tu decisión. Vuelve a intentarlo.');
+      return;
+    }
+    if (owner === accountId && decision === 'upload') void sync();
+  };
+  dialog.showModal();
+}
+
 async function mergeDevice(owner, remote) {
   if (await getState(owner, ['device-imported'])) return '';
+  const decision = await getState(owner, importDecision);
+  if (decision === 'keep') return '';
   const device = await allCards(null);
-  if (!device.length) return '';
+  if (!device.length || owner !== accountId) return '';
+  if (decision !== 'upload') {
+    askDeviceImport(owner, device.length);
+    return '';
+  }
   const known = new Set(remote.map(item => item.card?.id ?? item.id));
   const copies = device.filter(card => !known.has(card.id));
   notify('Incorporando las fichas de este dispositivo a la cuenta…');
@@ -213,6 +254,7 @@ export function initAccount() {
   showSession();
   $('#bSync').onclick = async () => {
     if (!navigator.onLine) { notify('Sin conexión. Los cambios se guardan en este dispositivo.'); return; }
+    deferredImports.delete(accountId);
     $('#bSync').disabled = true;
     notify('Sincronización pendiente…');
     await sync();
